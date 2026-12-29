@@ -1,0 +1,7 @@
+{
+  "version": "1.0.0",
+  "url": "https://github.com/USER/REPO/releases/download/v1.0.0/RSM_Setup.exe",
+  "sha256": "FILE_HASH",
+  "notes_ar": "الإصدار الأول من نظام RSM لإدارة المحلات والمخازن والفواتير",
+  "notes_en": "Initial release of RSM Retail & Warehouse Management System"
+}
